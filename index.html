@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamX - Infinite Anime Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Stream<span>X</span></div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Type anime or movie name...">
+            <button id="searchBtn">Search</button>
+            <input type="file" id="fileInput" accept="video/*" style="margin-left:10px;">
+            <button id="uploadBtn">Upload</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="player-wrapper">
+            <div id="playerPlaceholder" class="placeholder-text">
+                <p>No Media Loaded</p>
+                <span>Search for a title below and select an episode to begin streaming.</span>
+            </div>
+            <video id="mainPlayer" controls autoplay crossorigin="anonymous" style="display:none;"></video>
+        </div>
+
+        <div class="content-layout">
+            <section class="results-section">
+                <h3>Search Results</h3>
+                <div id="searchResults" class="results-grid">
+                    <p class="notice">Enter a title above to fetch global sources...</p>
+                </div>
+            </section>
+
+            <section class="episodes-section">
+                <h3>Episodes</h3>
+                <div id="episodeList" class="episode-links">
+                    <p class="notice">Select an anime from results to populate episodes.</p>
+                </div>
+            </section>
+        </div>
+        
+        <section class="library-section">
+            <h3>Library</h3>
+            <div id="videoLibrary" class="results-grid">
+                <p class="notice">No local videos yet. Use the upload control in the header.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
